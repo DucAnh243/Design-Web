@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head><title>HTML Form Text</title></head>
+    <body>
+        <style>
+            table{
+                text-align:center ;
+            }
+            .a{
+                padding-right: 50px;
+                padding-bottom: 10px;
+                padding-top: 10px;
+            }
+
+            .b{
+                width: 300px;
+            }
+            div{
+                border: 2px solid black;
+                width: 50%;
+                padding: 3px;
+            }
+        </style>
+        
+        <div>
+        <h1>HTML Form Text</h1>
+        
+
+        <form >
+            <table>
+            <tr>
+                <td class="a"><label for="name">Name </label></td>
+                <td class="b" align="left"><input type="text" id="name" name="Name" ><br></td>
+            </tr>
+            <tr>
+                <td class="a"><label for="address">Address</labal></td>
+                <td class="b" align="left"><input type="text" id="address" name="Address" ><br></td>
+            </tr>          
+            <tr>
+                <td class="a"><label for="email">Email</labal></td>
+                <td class="b" align="left"><input type="text" id="email" name="Email " ><br><br></td>
+            </tr>                 
+            <tr>
+                <td class="a"><label for="gender">Gender</labal></td>
+                <td class="b" align="left"><input type="radio" id="male" name="Gender" value="Male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="Gender" value="Female">
+                    <label for="female">Female</label></td>
+            </tr>       
+           
+            <tr>
+                <td class="a"><label for="hobbies">Hobbies</label></td>
+                <td class="b" align="left"><input type="checkbox" id="sports" name="Sports" >
+                    <label for="sports">Sports</label>
+                    <input type="checkbox" id="movies" name="Movies" >
+                    <label for="movies">Movies </label>
+                    <input type="checkbox" id="travelling" name="Travelling">
+                    <label for="travelling">Travelling</label>
+                    <br></td>
+            </tr>
+            <tr>
+                <td class="a"><label for="country">Country</label></td>
+                <td class="b" align="left"><select name="dropdown">
+                <option Value="Nepal" id="country">Nepal</option>
+                <option Value="VN" id="country">VN</select></option><br></td>
+            </tr>
+            <tr>
+                <td class="a"><label for"message">Message</label></td>
+                <td class="b" align="left"><input type="text" name="Mesage""><br></td></tr>
+            <tr>    
+                <td></td>
+                <td class="b" colspan="2" align="left" >
+                    <input type="submit">
+                    <input type="reset"></td>
+
+            </tr>
+            </table>
+        
+
+        </form>
+        
+        </div>
+    </body>
+</html>
